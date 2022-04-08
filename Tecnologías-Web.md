@@ -1,7 +1,7 @@
 # Herramientas:
 ## Para el desarrollo de este proyecto se hará uso del entorno MERN Stack utilizando Azure como Hosting.
-<a href="url"><img src="https://github.com/JoseFloresFigueroa/Eafy-Solutions/blob/main/MERN.jpg" align="left" height="300" width="580" ></a>
-<a href="url"><img src="https://github.com/JoseFloresFigueroa/Eafy-Solutions/blob/main/Azure.jpg" align="right" height="300" width="580" ></a>
+<a href="url"><img src="https://github.com/JoseFloresFigueroa/Eafy-Solutions/blob/main/MERN.jpg" align="left" height="170" width="380" ></a>
+<a href="url"><img src="https://github.com/JoseFloresFigueroa/Eafy-Solutions/blob/main/Azure.jpg" height="170" width="380" ></a>
 
 ## Github
 Tipo: Repositorio  
