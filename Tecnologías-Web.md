@@ -63,4 +63,11 @@ Campo: Front-End y Back-End
 * MERN Stack puede resultar vulnerable a ataques CSRF (Falsificación de Petición en Sitios Cruzados).
 * Microsoft Azure tiene muchas variables que se deben manejar, por lo que la curva de aprendizaje puede ser algo grande
 
+Para el desarrollo de este proyecto creemos que el uso del entorno MERN Stack se adequa perfectamente a las necesidades del cliente dado su uso nulo de licencias de pago (petición del cliente), su alto rendimiento al accesar la información de la base de datos debido al uso de MongoDB, el excelente rendimiento que React.js otorga a vista del usuario debido a la ejecución de virtual DOM y la alta reusabilidad que la naturaleza de sus componentes permite. 
+
+Dada la curva de aprendizaje sencilla que otorgan estas tecnologías y al uso de un mismo lenguaje para todo el entorno, creemos que las posibilidades de lograr un desarrollo veloz y eficiente son muy altas. Además de que MERN Stack nos permite entregar una solución que hace uso de las tecnologías más propicias del mercado.
+
+Además de todo esto, como punto de partida para la oficina, contamos con integrantes dentro de nuestro equipo que han trabajado previamente en proyectos utilizando alguna de las tecnologías en MERN Stack. Dicho esto, la experiencia individual que cada integrante puede aportar a los distintos apartados del proyecto es muy valiosa.
+
+
 
