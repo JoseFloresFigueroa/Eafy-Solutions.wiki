@@ -28,4 +28,36 @@ Campo: Back-End
 Tipo: Biblioteca
 Campo: Back-End
 
-## React-Bootstrap
+## Azure
+Tipo: Servicio de Nube
+Campo: Front-End y Back-End
+
+
+## Ventajas de las tecnologías seleccionadas
+
+* MERN Stack reúne el uso de varias tecnologías donde cada una cuenta con una curva de aprendizaje bastante sencilla.
+* MERN Stack soporta el desarrollo MVC (Model View Controller) para un mejor proceso de desarrollo.
+* MERN Stack hace uso de algunas de las mejores y más demandadas tecnologías del mercado.
+* MERN Stack provee a la aplicación de un rendimiento directo y rápido para ejecutar sus operaciones en Back End.
+* El desarrollo se lleva a cabo en un entorno con un mismo lenguaje, Javascript, lo que facilita y agiliza el desarrollo para todos los miembros del equipo.
+* Se obtiene la opción de poder transportar fácilmente la aplicación web a una aplicación móvil gracias a React Native.
+* El uso de MongoDB al ser de código abierto no requiere el pago de una licencia.
+* MongoDB tiene una escalabilidad horizontal, por lo que tiene un rendimiento mucho más eficiente con el incremento de los datos.
+* MongoDB otorga una base de datos distribuida con un rendimiento muy rápido.
+* Node.js nos permite utilizar código de Javascript para el desarrollo Back End.
+* El uso de Node.js hace el desarrollo sumamente rápido y sencillo.Esto debido a que es muy fácil de configurar y personalizar.
+* Node.js permite definir rutas de la aplicación basada en métodos HTTP y URLs.
+* Express.js convierte las tareas del back end en código sumamente simple y eficiente.
+* El uso de React.js permite que la reusabilidad del código pueda incrementar de gran medida debido a su alto enfoque hacia la creación de componentes.
+* El rendimiento de la aplicación es muy alto con React.js debido a que su virtual DOM compara los estados de cada componente mostrado en la página y solo actualiza aquellos que han cambiado. A diferencia del rendimiento que provee el actualizar la página entera.
+
+## Desventajas de las tecnologías seleccionadas
+* A diferencia de SQL, MongoDB no cuenta con Joins para sus consultas. Estas operaciones se realizan de otra manera.
+* En cuanto a otras herramientas de Front End, existen alternativas como Angular.js que manejan de mejor manera la administración de archivos en el proyecto y que otorga más facilidades para el Testing.
+* Debido al uso de React.js, en ocasiones el hecho de contar con todas las características de Javascript, HTML y CSS en un mismo archivo puede resultar en código muy complejo.
+* MongoDB puede en ocasiones perder información que previamente reconoció como “almacenada correctamente”.
+* El virtual DOM empleado por React puede en ocasiones realizar mucho rendering innecesario.
+* MERN Stack es menos escalable que otras herramientas dado que no tiene un enfoque dirigido a ello.
+* MERN Stack puede resultar vulnerable a ataques CSRF (Falsificación de Petición en Sitios Cruzados).
+
+
