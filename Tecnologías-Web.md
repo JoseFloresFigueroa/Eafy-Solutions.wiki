@@ -1,7 +1,7 @@
 # Herramientas:
 ## Para el desarrollo de este proyecto se hará uso del entorno MERN Stack utilizando Azure como Hosting.
-![MERN Stack](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcodeschool.vn%2Fcourses%2Fkhoa-hoc-fullstack-mern-va-pern%2F&psig=AOvVaw0uKv28ryw_jA8rXVU8nOj1&ust=1649468367922000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCNjixP2qg_cCFQAAAAAdAAAAABAD)
-![Azure](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdev.to%2Fitsrakesh%2Fhow-to-host-your-website-on-azure-5h11&psig=AOvVaw2gOgZa51DWb3GaqBgNEdTc&ust=1649468406920000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCMiNuOaqg_cCFQAAAAAdAAAAABAJ)
+![MERN Stack](https://github.com/JoseFloresFigueroa/Eafy-Solutions/blob/main/MERN.jpg)
+![Azure](https://github.com/JoseFloresFigueroa/Eafy-Solutions/blob/main/Azure.jpg)
 
 ## Github
 Tipo: Repositorio
