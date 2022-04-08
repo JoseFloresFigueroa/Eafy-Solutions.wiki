@@ -1,39 +1,71 @@
 # Herramientas:
 ## Para el desarrollo de este proyecto se hará uso del entorno MERN Stack utilizando Azure como Hosting.
-![MERN Stack](https://github.com/JoseFloresFigueroa/Eafy-Solutions/blob/main/MERN.jpg)
-![Azure](https://github.com/JoseFloresFigueroa/Eafy-Solutions/blob/main/Azure.jpg)
+<a href="url"><img src="https://github.com/JoseFloresFigueroa/Eafy-Solutions/blob/main/MERN.jpg" align="left" height="300" width="580" ></a>
+<a href="url"><img src="https://github.com/JoseFloresFigueroa/Eafy-Solutions/blob/main/Azure.jpg" align="right" height="300" width="580" ></a>
 
 ## Github
-Tipo: Repositorio
+Tipo: Repositorio  
 Campo: Front-End y Back-End
 
 ## Visual Studio Code
-Tipo: Editor de Texto
+Tipo: Editor de Texto  
 Campo: Front-End y Back-End
 
+## Azure
+Tipo: Servicio de Nube  
+Campo: Front-End y Back-End
+
+## MongoDB
+Tipo: Base de Datos  
+Campo: Back-End
+
 ## React.js
-Tipo: Biblioteca
+Tipo: Librería  
 Campo: Front-End
 
 ## Node.js
-Tipo: Entorno de Trabajo
-Campo: Back-End
+Tipo: Framework  
+Campo: Back-End y Servidor
 
 ## Express.js
-Tipo: Framework
+Tipo: Framework  
 Campo: Back-End
 
+# Librerías de Entorno
 ## Mongoose
-Tipo: Biblioteca
+Tipo: Librería    
 Campo: Back-End
+
+## React Native
+Tipo: Framework  
+Campo: Front-End
 
 ## SheetJS
-Tipo: Biblioteca
+Tipo: Librería    
 Campo: Back-End
 
-## Azure
-Tipo: Servicio de Nube
-Campo: Front-End y Back-End
+## Mocha.js
+Tipo: Framework  
+Campo: Back-End
+
+## Chai.js
+Tipo: Librería    
+Campo: Back-End
+
+## Jest
+Tipo: Librería    
+Campo: Front-End
+
+# Librerías UI
+## React Bootsrap
+Tipo: Librería  
+Campo: Front-End
+
+## Reactstrap
+Tipo: Librería  
+Campo: Front-End
+
+
 
 
 ## Ventajas de las tecnologías seleccionadas
@@ -65,12 +97,6 @@ Campo: Front-End y Back-End
 * MERN Stack es menos escalable que otras herramientas dado que no tiene un enfoque dirigido a ello.
 * MERN Stack puede resultar vulnerable a ataques CSRF (Falsificación de Petición en Sitios Cruzados).
 * Microsoft Azure tiene muchas variables que se deben manejar, por lo que la curva de aprendizaje puede ser algo grande
-
-Para el desarrollo de este proyecto creemos que el uso del entorno MERN Stack se adequa perfectamente a las necesidades del cliente dado su uso nulo de licencias de pago (petición del cliente), su alto rendimiento al accesar la información de la base de datos debido al uso de MongoDB, el excelente rendimiento que React.js otorga a vista del usuario debido a la ejecución de virtual DOM y la alta reusabilidad que la naturaleza de sus componentes permite. 
-
-Dada la curva de aprendizaje sencilla que otorgan estas tecnologías y al uso de un mismo lenguaje para todo el entorno, creemos que las posibilidades de lograr un desarrollo veloz y eficiente son muy altas. Además de que MERN Stack nos permite entregar una solución que hace uso de las tecnologías más propicias del mercado.
-
-Además de todo esto, como punto de partida para la oficina, contamos con integrantes dentro de nuestro equipo que han trabajado previamente en proyectos utilizando alguna de las tecnologías en MERN Stack. Dicho esto, la experiencia individual que cada integrante puede aportar a los distintos apartados del proyecto es muy valiosa.
 
 ## Justificación
 Para el desarrollo de este proyecto creemos que el uso del entorno MERN Stack se adequa perfectamente a las necesidades del cliente dado su uso nulo de licencias de pago (petición del cliente), su alto rendimiento al accesar la información de la base de datos debido al uso de MongoDB, el excelente rendimiento que React.js otorga a vista del usuario debido a la ejecución de virtual DOM y la alta reusabilidad que la naturaleza de sus componentes permite. 
