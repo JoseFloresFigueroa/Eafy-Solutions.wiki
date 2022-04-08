@@ -50,6 +50,8 @@ Campo: Front-End y Back-End
 * Express.js convierte las tareas del back end en código sumamente simple y eficiente.
 * El uso de React.js permite que la reusabilidad del código pueda incrementar de gran medida debido a su alto enfoque hacia la creación de componentes.
 * El rendimiento de la aplicación es muy alto con React.js debido a que su virtual DOM compara los estados de cada componente mostrado en la página y solo actualiza aquellos que han cambiado. A diferencia del rendimiento que provee el actualizar la página entera.
+* Microsoft Azure cuenta con un alto nivel de disponibilidad (99.95%)
+* Microsoft Azure es bastante seguro y tiene protección multicapa
 
 ## Desventajas de las tecnologías seleccionadas
 * A diferencia de SQL, MongoDB no cuenta con Joins para sus consultas. Estas operaciones se realizan de otra manera.
@@ -59,5 +61,6 @@ Campo: Front-End y Back-End
 * El virtual DOM empleado por React puede en ocasiones realizar mucho rendering innecesario.
 * MERN Stack es menos escalable que otras herramientas dado que no tiene un enfoque dirigido a ello.
 * MERN Stack puede resultar vulnerable a ataques CSRF (Falsificación de Petición en Sitios Cruzados).
+* Microsoft Azure tiene muchas variables que se deben manejar, por lo que la curva de aprendizaje puede ser algo grande
 
 
